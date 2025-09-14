@@ -1,5 +1,5 @@
 # simple_todo.py
-
+# for adding the tasks and removong the tasks
 TASKS_FILE = "tasks.txt"
 
 def load_tasks():
